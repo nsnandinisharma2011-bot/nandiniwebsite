@@ -95,3 +95,4 @@ Netlify, Vercel and Cloudflare each have a "Domains" section that shows the exac
 - Your Wix site is not affected by anything in this folder.
 - Once you have a live address you can add a social-share preview image: put a 1200×630 image in `assets/images/` and add `<meta property="og:image" content="https://YOUR-DOMAIN/assets/images/share.jpg">` inside the `<head>` of `index.html`.
 # nandiniwebsite
+# nandiniwebsite
